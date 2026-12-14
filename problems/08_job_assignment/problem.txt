@@ -1,0 +1,23 @@
+8. Job Assignment
+=================
+
+7 candidates, 6 regions (New York, Tunis, Antalya, Paris, Moscow, Hong Kong). xij = 1 if candidate i is assigned to region j.
+Minimize the total wrong-answer percentage; every region gets exactly one manager, every candidate at most one region.
+
+Minimize  17 x11 + 30 x12 + 15 x13 + 13 x14 + 15 x15 + 21 x16 + 28 x21 + 14 x22 + 23 x23 + 20 x24 + 25 x25 + 18 x26 + 25 x31 + 22 x32 + 18 x33 + 19 x34 + 20 x35 + 27 x36 + 20 x41 + 16 x42 + 13 x43 + 18 x44 + 22 x45 + 20 x46 + 26 x51 + 27 x52 + 13 x53 + 29 x54 + 22 x55 + 26 x56 + 11 x61 + 25 x62 + 9 x63 + 37 x64 + 42 x65 + 12 x66 + 15 x71 + 23 x72 + 29 x73 + 11 x74 + 12 x75 + 19 x76
+
+Subject to:
+  candidate_1: x11 + x12 + x13 + x14 + x15 + x16 <= 1
+  candidate_2: x21 + x22 + x23 + x24 + x25 + x26 <= 1
+  candidate_3: x31 + x32 + x33 + x34 + x35 + x36 <= 1
+  candidate_4: x41 + x42 + x43 + x44 + x45 + x46 <= 1
+  candidate_5: x51 + x52 + x53 + x54 + x55 + x56 <= 1
+  candidate_6: x61 + x62 + x63 + x64 + x65 + x66 <= 1
+  candidate_7: x71 + x72 + x73 + x74 + x75 + x76 <= 1
+  region_1: x11 + x21 + x31 + x41 + x51 + x61 + x71 == 1
+  region_2: x12 + x22 + x32 + x42 + x52 + x62 + x72 == 1
+  region_3: x13 + x23 + x33 + x43 + x53 + x63 + x73 == 1
+  region_4: x14 + x24 + x34 + x44 + x54 + x64 + x74 == 1
+  region_5: x15 + x25 + x35 + x45 + x55 + x65 + x75 == 1
+  region_6: x16 + x26 + x36 + x46 + x56 + x66 + x76 == 1
+  all variables >= 0

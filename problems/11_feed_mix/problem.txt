@@ -1,0 +1,14 @@
+11. Agricultural Planning - A Feed Mix Problem
+==============================================
+
+Pounds of limestone (x1), corn (x2), soybean meal (x3). Minimize cost subject to total feed >= 20000 lb, calcium 0.8%..1.2%, protein >= 22%, fiber <= 5% (percentages of the total mix weight).
+
+Minimize  0.04 x1 + 0.15 x2 + 0.4 x3
+
+Subject to:
+  total_feed: x1 + x2 + x3 >= 20000
+  calcium_min: 0.372 x1 - 0.007 x2 - 0.006 x3 >= 0
+  calcium_max: 0.368 x1 - 0.011 x2 - 0.01 x3 <= 0
+  protein_min: -0.22 x1 - 0.13 x2 + 0.28 x3 >= 0
+  fiber_max: -0.05 x1 - 0.03 x2 + 0.03 x3 <= 0
+  all variables >= 0

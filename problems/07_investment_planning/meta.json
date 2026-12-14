@@ -1,0 +1,9 @@
+{
+  "name": "investment_planning",
+  "title": "7. Investment Planning",
+  "objective_sense": "max",
+  "obj_sign": 1.0,
+  "n_variables": 6,
+  "n_rows": 14,
+  "has_integer_variant": true
+}

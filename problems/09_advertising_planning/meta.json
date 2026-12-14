@@ -1,0 +1,9 @@
+{
+  "name": "advertising_planning",
+  "title": "9. Advertising Planning",
+  "objective_sense": "max",
+  "obj_sign": 1.0,
+  "n_variables": 9,
+  "n_rows": 10,
+  "has_integer_variant": true
+}

@@ -1,0 +1,9 @@
+{
+  "name": "feed_mix",
+  "title": "11. Agricultural Planning - A Feed Mix Problem",
+  "objective_sense": "min",
+  "obj_sign": -1.0,
+  "n_variables": 3,
+  "n_rows": 5,
+  "has_integer_variant": false
+}

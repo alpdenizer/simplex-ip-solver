@@ -1,0 +1,25 @@
+4. Personnel Scheduling
+=======================
+
+Supermarket cashier shifts. F1: full-time 09-17, F2: full-time 13-21, P1..P9: part-time 4-hour shifts starting at 09:00 ... 17:00.
+Cover the hourly POS demand, at most 12 full-timers and at most 20 part-timers (2/3 of the 120 cashier-hours); minimize daily salary (TL).
+F1 has a lunch break, so it counts 0.5 during 12-13 and 13-14.
+
+Minimize  1800 F1 + 2100 F2 + 1200 P1 + 1200 P2 + 1200 P3 + 1200 P4 + 1200 P5 + 1200 P6 + 1200 P7 + 1200 P8 + 1200 P9
+
+Subject to:
+  POS_09-10: F1 + P1 >= 4
+  POS_10-11: F1 + P1 + P2 >= 8
+  POS_11-12: F1 + P1 + P2 + P3 >= 10
+  POS_12-13: 0.5 F1 + P1 + P2 + P3 + P4 >= 12
+  POS_13-14: 0.5 F1 + F2 + P2 + P3 + P4 + P5 >= 14
+  POS_14-15: F1 + F2 + P3 + P4 + P5 + P6 >= 8
+  POS_15-16: F1 + F2 + P4 + P5 + P6 + P7 >= 8
+  POS_16-17: F1 + F2 + P5 + P6 + P7 + P8 >= 8
+  POS_17-18: F2 + P6 + P7 + P8 + P9 >= 10
+  POS_18-19: F2 + P7 + P8 + P9 >= 14
+  POS_19-20: F2 + P8 + P9 >= 14
+  POS_20-21: F2 + P9 >= 10
+  part_time_limit: P1 + P2 + P3 + P4 + P5 + P6 + P7 + P8 + P9 <= 20
+  full_time_limit: F1 + F2 <= 12
+  all variables >= 0

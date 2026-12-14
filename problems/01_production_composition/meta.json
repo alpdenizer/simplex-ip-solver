@@ -1,0 +1,9 @@
+{
+  "name": "production_composition",
+  "title": "1. Production Planning - Product Composition",
+  "objective_sense": "max",
+  "obj_sign": 1.0,
+  "n_variables": 5,
+  "n_rows": 3,
+  "has_integer_variant": true
+}

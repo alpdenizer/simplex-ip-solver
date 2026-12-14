@@ -1,0 +1,17 @@
+3. Currency Exchange Planning
+=============================
+
+Currencies: 1=Dollar, 2=Euro, 3=Yuan, 4=Peso, 5=Yen (millions).
+x_ij = amount of currency i sold to buy currency j; x_ii = cash kept in currency i at the end of the day.
+Positions: USA +2, Europe +5, China -8, Mexico +15, Japan -1280.
+Maximize the final assets valued in dollars (coefficients exactly as printed in the textbook).
+
+Maximize  x11 + 1.427 x22 + 0.1236 x33 + 0.076 x44 + 0.00444 x55
+
+Subject to:
+  balance_currency_1: x11 + x12 + x13 + x14 + x15 - 1.425 x21 - 0.1234 x31 - 0.0759 x41 - 0.00443 x51 == 2
+  balance_currency_2: x21 + x22 + x23 + x24 + x25 - 0.6998 x12 - 0.08647 x32 - 0.0532 x42 - 0.0031 x52 == 5
+  balance_currency_3: x31 + x32 + x33 + x34 + x35 - 8.078 x13 - 11.55 x23 - 0.6146 x43 - 0.03586 x53 == -8
+  balance_currency_4: x41 + x42 + x43 + x44 + x45 - 13.135 x14 - 18.77 x24 - 1.625 x34 - 0.05815 x54 == 15
+  balance_currency_5: x51 + x52 + x53 + x54 + x55 - 224.7 x15 - 320.7 x25 - 27.76 x35 - 17.102 x45 == -1280
+  all variables >= 0

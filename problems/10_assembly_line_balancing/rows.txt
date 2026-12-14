@@ -1,0 +1,5 @@
+part_1_output[>=]
+part_2_output[>=]
+part_3_output[>=]
+dept_1_capacity
+dept_2_capacity

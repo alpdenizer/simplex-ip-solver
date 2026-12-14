@@ -1,0 +1,14 @@
+budget_year_1
+budget_year_2
+budget_year_3
+budget_year_4
+budget_year_5
+georgia_or_azerbaijan
+izmir_needs_network
+at_least_one_plant[>=]
+ub_x1
+ub_x2
+ub_x3
+ub_x4
+ub_x5
+ub_x6

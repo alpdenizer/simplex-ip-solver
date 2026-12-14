@@ -1,0 +1,9 @@
+{
+  "name": "job_assignment",
+  "title": "8. Job Assignment",
+  "objective_sense": "min",
+  "obj_sign": -1.0,
+  "n_variables": 42,
+  "n_rows": 19,
+  "has_integer_variant": true
+}

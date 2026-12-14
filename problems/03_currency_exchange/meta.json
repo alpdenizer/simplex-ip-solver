@@ -1,0 +1,9 @@
+{
+  "name": "currency_exchange",
+  "title": "3. Currency Exchange Planning",
+  "objective_sense": "max",
+  "obj_sign": 1.0,
+  "n_variables": 25,
+  "n_rows": 10,
+  "has_integer_variant": false
+}

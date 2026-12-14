@@ -1,0 +1,9 @@
+{
+  "name": "cash_flow",
+  "title": "5. Cash Flow Planning",
+  "objective_sense": "max",
+  "obj_sign": 1.0,
+  "n_variables": 20,
+  "n_rows": 27,
+  "has_integer_variant": false
+}

@@ -1,0 +1,19 @@
+9. Advertising Planning
+=======================
+
+Media plan (costs in 1000 TL, audience in 1000 persons). Maximize potential customers reached with a 500 (1000 TL) budget, at least 2,000,000 high-income customers, TV <= 300, print <= 200, at least 3 ads per TV channel and per newspaper, at most 3 per magazine.
+
+Maximize  5000 TP1 + 3000 T1 + 4000 TP2 + 2500 T2 + 400 R1 + 2300 G1 + 1300 G2 + 500 M1 + 600 M2
+
+Subject to:
+  budget: 30 TP1 + 20 T1 + 27 TP2 + 18 T2 + 5 R1 + 16 G1 + 12 G2 + 7.5 M1 + 7 M2 <= 500
+  high_income_reach: 75 TP1 + 60 T1 + 100 TP2 + 75 T2 + 24 R1 + 50 G1 + 49 G2 + 60 M1 + 55 M2 >= 2000
+  tv_budget: 30 TP1 + 20 T1 + 27 TP2 + 18 T2 <= 300
+  print_budget: 16 G1 + 12 G2 + 7.5 M1 + 7 M2 <= 200
+  tv1_min_ads: TP1 + T1 >= 3
+  tv2_min_ads: TP2 + T2 >= 3
+  paper1_min_ads: G1 >= 3
+  paper2_min_ads: G2 >= 3
+  magazine1_max_ads: M1 <= 3
+  magazine2_max_ads: M2 <= 3
+  all variables >= 0

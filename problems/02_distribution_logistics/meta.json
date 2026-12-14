@@ -1,0 +1,9 @@
+{
+  "name": "distribution_logistics",
+  "title": "2. Distribution and Logistic Planning",
+  "objective_sense": "min",
+  "obj_sign": -1.0,
+  "n_variables": 30,
+  "n_rows": 7,
+  "has_integer_variant": false
+}

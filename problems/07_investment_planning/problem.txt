@@ -1,0 +1,20 @@
+7. Investment Planning
+======================
+
+Six investment alternatives, 5-year budgets (1000 TL). xi = realized fraction of investment i (0..1).
+At most one of Georgia (4) / Azerbaijan (5); Izmir facility (1) requires Turkey network (2); at least one plant project among 1, 3, 6.
+The integer variant makes every xi binary (all-or-nothing investments).
+
+Maximize  8000 x1 + 4000 x2 + 6000 x3 + 10000 x4 + 5000 x5 + 5500 x6
+
+Subject to:
+  budget_year_1: 1000 x1 + 1000 x2 + 3000 x3 + 2000 x4 + 500 x5 + 1000 x6 <= 5000
+  budget_year_2: 2000 x1 + 500 x2 + 2000 x3 + 1000 x4 + 1000 x5 + 1500 x6 <= 4500
+  budget_year_3: 2700 x1 + 2000 x2 + 1000 x3 + 4000 x4 + 1000 x5 + 2000 x6 <= 7000
+  budget_year_4: 2000 x1 + 1000 x2 + 1000 x3 + 2000 x4 + 500 x5 + 1500 x6 <= 4000
+  budget_year_5: 1000 x1 - 400 x2 + 1000 x3 + 2000 x4 - 300 x5 + 500 x6 <= 3000
+  georgia_or_azerbaijan: x4 + x5 <= 1
+  izmir_needs_network: x1 - x2 <= 0
+  at_least_one_plant: x1 + x3 + x6 >= 1
+  x1 <= 1, x2 <= 1, x3 <= 1, x4 <= 1, x5 <= 1, x6 <= 1
+  all variables >= 0

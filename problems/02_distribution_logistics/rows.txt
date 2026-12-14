@@ -1,0 +1,7 @@
+requirement_I[>=]
+requirement_A[>=]
+capacity_K
+capacity_Z
+capacity_B
+capacity_D
+capacity_E

@@ -1,0 +1,9 @@
+{
+  "name": "assembly_line_balancing",
+  "title": "10. Production Planning - Assembly Line Balancing",
+  "objective_sense": "max",
+  "obj_sign": 1.0,
+  "n_variables": 7,
+  "n_rows": 5,
+  "has_integer_variant": false
+}

@@ -1,0 +1,19 @@
+2. Distribution and Logistic Planning
+=====================================
+
+Variable XY = tons of wheat shipped from city X to city Y per month.
+Codes: I=Istanbul, A=Ankara, K=Kirklareli, Z=Izmir, B=Balikesir, D=Adana, E=Erzurum.
+Istanbul must receive 7000 t and Ankara 3000 t (net inflow). Storage cities can ship out (net) at most their capacity.
+Minimize total transportation cost (TL).
+
+Minimize  500 IA + 500 AI + 200 IK + 200 KI + 200 IZ + 200 ZI + 400 IB + 400 BI + 800 ID + 800 DI + 700 IE + 700 EI + 400 AZ + 400 ZA + 300 AB + 300 BA + 350 AD + 350 DA + 600 AE + 600 EA + 500 KZ + 500 ZK + 300 ZB + 300 BZ + 300 ZD + 300 DZ + 950 BD + 950 DB + 700 DE + 700 ED
+
+Subject to:
+  requirement_I: -IA + AI - IK + KI - IZ + ZI - IB + BI - ID + DI - IE + EI >= 7000
+  requirement_A: IA - AI - AZ + ZA - AB + BA - AD + DA - AE + EA >= 3000
+  capacity_K: -IK + KI + KZ - ZK <= 2000
+  capacity_Z: -IZ + ZI - AZ + ZA - KZ + ZK + ZB - BZ + ZD - DZ <= 2000
+  capacity_B: -IB + BI - AB + BA - ZB + BZ + BD - DB <= 1500
+  capacity_D: -ID + DI - AD + DA - ZD + DZ - BD + DB + DE - ED <= 3500
+  capacity_E: -IE + EI - AE + EA - DE + ED <= 1500
+  all variables >= 0

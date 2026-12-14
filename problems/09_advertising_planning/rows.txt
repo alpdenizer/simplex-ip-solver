@@ -1,0 +1,10 @@
+budget
+high_income_reach[>=]
+tv_budget
+print_budget
+tv1_min_ads[>=]
+tv2_min_ads[>=]
+paper1_min_ads[>=]
+paper2_min_ads[>=]
+magazine1_max_ads
+magazine2_max_ads

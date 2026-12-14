@@ -1,0 +1,5 @@
+total_feed[>=]
+calcium_min[>=]
+calcium_max
+protein_min[>=]
+fiber_max

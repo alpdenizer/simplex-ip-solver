@@ -1,0 +1,9 @@
+{
+  "name": "production_stock_balancing",
+  "title": "6. Production Planning - Production/Stock Balancing",
+  "objective_sense": "min",
+  "obj_sign": -1.0,
+  "n_variables": 20,
+  "n_rows": 35,
+  "has_integer_variant": true
+}

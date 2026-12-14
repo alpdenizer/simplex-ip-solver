@@ -1,0 +1,15 @@
+10. Production Planning - Assembly Line Balancing
+=================================================
+
+xij = weekly hours department i spends on part j; y = number of final assemblies (limited by the scarcest part).
+Maximize y.
+
+Maximize  y
+
+Subject to:
+  part_1_output: 8 x11 + 6 x21 - y >= 0
+  part_2_output: 5 x12 + 12 x22 - y >= 0
+  part_3_output: 10 x13 + 4 x23 - y >= 0
+  dept_1_capacity: x11 + x12 + x13 <= 100
+  dept_2_capacity: x21 + x22 + x23 <= 80
+  all variables >= 0

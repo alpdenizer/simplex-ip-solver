@@ -1,0 +1,15 @@
+1. Production Planning - Product Composition
+============================================
+
+Five products use lathe, drilling and assembly time. Maximize weekly profit.
+Lathe: 3 machines x 2 shifts x 8 h x 6 days = 17280 min/week.
+Drill: 2 machines x 2 shifts x 8 h x 6 days = 11520 min/week.
+Assembly: 8 workers x 8 h x 6 days = 23040 man-min/week.
+
+Maximize  55 x1 + 60 x2 + 35 x3 + 40 x4 + 20 x5
+
+Subject to:
+  lathe: 12 x1 + 20 x2 + 25 x4 + 15 x5 <= 17280
+  drill: 10 x1 + 8 x2 + 16 x3 <= 11520
+  assembly: 20 x1 + 20 x2 + 20 x3 + 20 x4 + 20 x5 <= 23040
+  all variables >= 0
