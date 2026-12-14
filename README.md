@@ -1,6 +1,6 @@
 # simplex-ip-solver
 
-[![tests](https://github.com/alpdenizer/simplex-ip-solver/actions/workflows/test.yml/badge.svg)](https://github.com/alpdenizer/simplex-ip-solver/actions/workflows/tests.yml)
+[![tests](https://github.com/alpdenizer/simplex-ip-solver/actions/workflows/test.yml/badge.svg)](https://github.com/alpdenizer/simplex-ip-solver/actions/workflows/test.yml)
 ![python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
