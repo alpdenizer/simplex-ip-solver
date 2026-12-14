@@ -29,7 +29,7 @@ Everything is verified against scipy/HiGHS: **32 automated tests, 17 textbook pr
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/simplex-ip-solver.git
+git clone https://github.com/alpdenizer/simplex-ip-solver.git
 cd simplex-ip-solver
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -e ".[test,bench]"
